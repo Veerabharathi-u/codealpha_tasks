@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Image Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>My Responsive Image Gallery</h1>
+    </header>
+
+    <div class="filter-controls">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="nature">Nature</button>
+        <button class="filter-btn" data-filter="urban">Urban</button>
+        <button class="filter-btn" data-filter="abstract">Abstract</button>
+    </div>
+
+    <div class="gallery-container">
+        <div class="gallery-item nature" data-category="nature">
+            <img src="images/nature-1.jpg" alt="A beautiful nature scene" data-index="0">
+        </div>
+        
+        <div class="gallery-item urban" data-category="urban">
+            <img src="images/urban-1.jpg" alt="Cityscape at night" data-index="1">
+        </div>
+
+        <div class="gallery-item abstract" data-category="abstract">
+            <img src="images/abstract-1.jpg" alt="Colorful abstract art" data-index="2">
+        </div>
+        
+        </div>
+
+    <div id="lightbox" class="lightbox">
+        <span class="close-btn">&times;</span>
+        <button class="nav-btn prev-btn">Previous</button>
+        <img class="lightbox-content" id="lightbox-img" src="" alt="">
+        <button class="nav-btn next-btn">Next</button>
+        <div class="image-caption">Image Description Here</div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
